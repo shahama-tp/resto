@@ -93,18 +93,7 @@ class TableCard extends StatelessWidget {
                         for (var item in items)
                           Padding(
                             padding: const EdgeInsets.only(bottom: 4),
-                            child: Text(
-                              item,
-                              style: TextStyle(
-                                fontSize: items.first == item ? 14 : 13,
-                                fontWeight: items.first == item
-                                    ? FontWeight.w600
-                                    : FontWeight.normal,
-                                color: items.first == item
-                                    ? Colors.black87
-                                    : Colors.black54,
-                              ),
-                            ),
+                            child: Text(item),
                           ),
                         const Spacer(),
                         Row(
