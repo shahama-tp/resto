@@ -13,7 +13,7 @@ class RestaurantApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Restaurant Dashboard',
-      home: const DashboardScreen(),
+      home:  DashboardScreen(),
       debugShowCheckedModeBanner: false,
     );
   }
